@@ -212,7 +212,7 @@ if st.session_state.master_data is not None:
 else:
     st.info("👋 Upload CSV/Excel MDT files in the sidebar to begin.")
 
-%%writefile -a app.py
+
 
     with t_coach:
         # Change 1: Tabs for view selection with icons
@@ -392,7 +392,7 @@ else:
                 else: st.write(f"**Recommendation:** High risk detected. Rotation required.{note_text}")
             else: st.warning("No performance data found.")
 
-          %%writefile -a app.py
+          
 
     with t_analyst:
         # 1. FIXED Status Logic (Exact Hardcoded Mapping)
@@ -557,7 +557,7 @@ else:
                         if speed_pct > 0.90: st.success("**High Line Secure:** Safe to push high; player has the recovery speed required.")
                         else: st.error("**High Line At Risk:** Low top-end speed. High risk of exposure behind the line.")
         st.divider()
-%%writefile -a app.py
+
 
     with t_perf:
         # --- 1. SQUAD TRIAGE MATRIX (TOTAL WORKLOAD TAB) ---
@@ -941,7 +941,7 @@ else:
                     st.write("**Recommendation:** Reduce total volume by 10-15% in the next session to prioritize recovery while maintaining intensity density.")
                 else:
                     st.write("**Recommendation:** Immediate reduction in load required. Pivot to the 'Recovery and Rehabilitation' focus until wellness markers normalize.")
-                  %%writefile -a app.py
+                  
 
     with t_med:
         st.markdown(f"### 🏥 Medical & Availability: {sel_player}")
@@ -1110,7 +1110,7 @@ else:
                 st.success(f"✅ No injury records found for {sel_player}.")
         else:
             st.warning("⚠️ No Injury/Illness data detected.")
-          %%writefile -a app.py
+          
 
 else:
     st.info("👋 Upload data to begin.")
